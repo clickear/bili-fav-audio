@@ -5,7 +5,7 @@
     "mid": 108635541,
     "attr": 0,
     "title": "默认收藏夹",
-    "cover": "http://i0.hdslb.com/bfs/archive/8068708e27d9a8aa1637e268bee7ba59e6e69b34.jpg",
+    "cover": "http://i1.hdslb.com/bfs/archive/474f29347e48790dd044bfbb0733e8193b9944c8.jpg",
     "upper": {
       "mid": 108635541,
       "name": "clickear",
@@ -28,7 +28,7 @@
     "state": 0,
     "fav_state": 0,
     "like_state": 0,
-    "media_count": 295,
+    "media_count": 296,
     "is_top": false,
     "is_kid_playlist": false,
     "kid_playlist_desc": ""
@@ -3173,6 +3173,14 @@
       "cover": "http://i2.hdslb.com/bfs/archive/1f8d2f998c1643e0ce2912d43c80a052e14cbdd7.jpg",
       "author": "佩萱是个迷",
       "ctime": 1794674747
+    },
+    "BV1uXWm61EmY": {
+      "bvid": "BV1uXWm61EmY",
+      "title": "不要借逻辑之名，推销个人价值观",
+      "intro": "@WY的灯塔  不要借逻辑之名，推销个人价值观，本集以“不要选择故土，要选择沃土”的为例，分析价值主张与逻辑论证的区别，揭示诉诸人身、稻草人谬误及逻辑术语的修辞化问题。进一步从存在主义、身份义务化、价值普遍化与认知负担出发，反思故乡观念如何影响个人判断与行动选择。强调批判性思维不仅要审查他人的论证，更要反思自身的认识装置，维护自主判断与多元选择的可能性",
+      "cover": "http://i1.hdslb.com/bfs/archive/474f29347e48790dd044bfbb0733e8193b9944c8.jpg",
+      "author": "哲学有用论",
+      "ctime": 1794418556
     }
   }
 }

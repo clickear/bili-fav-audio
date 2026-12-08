@@ -5,7 +5,7 @@
     "mid": 108635541,
     "attr": 0,
     "title": "默认收藏夹",
-    "cover": "http://i1.hdslb.com/bfs/archive/474f29347e48790dd044bfbb0733e8193b9944c8.jpg",
+    "cover": "http://i2.hdslb.com/bfs/archive/db2563c7475f4ef8a94a489fb57bffe30ed182d5.jpg",
     "upper": {
       "mid": 108635541,
       "name": "clickear",
@@ -28,7 +28,7 @@
     "state": 0,
     "fav_state": 0,
     "like_state": 0,
-    "media_count": 296,
+    "media_count": 298,
     "is_top": false,
     "is_kid_playlist": false,
     "kid_playlist_desc": ""
@@ -3181,6 +3181,22 @@
       "cover": "http://i1.hdslb.com/bfs/archive/474f29347e48790dd044bfbb0733e8193b9944c8.jpg",
       "author": "哲学有用论",
       "ctime": 1794418556
+    },
+    "BV1uV1kzeEA4": {
+      "bvid": "BV1uV1kzeEA4",
+      "title": "当你把长期出差当成免费旅游",
+      "intro": "-",
+      "cover": "http://i2.hdslb.com/bfs/archive/db2563c7475f4ef8a94a489fb57bffe30ed182d5.jpg",
+      "author": "肥鱼本肥",
+      "ctime": 1796207743
+    },
+    "BV1n71ezZEuR": {
+      "bvid": "BV1n71ezZEuR",
+      "title": "有没有知道哪个原理以后厨艺大涨了",
+      "intro": "-",
+      "cover": "http://i1.hdslb.com/bfs/archive/e9e15bbb51bb85bf332cd68343baf294c1659fd8.jpg",
+      "author": "该用户不爱吃香菇",
+      "ctime": 1796128448
     }
   }
 }

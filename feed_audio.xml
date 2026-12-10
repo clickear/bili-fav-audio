@@ -5,7 +5,7 @@
     <link>https://space.bilibili.com/108635541/favlist?fid=55743041</link>
     <description>默认收藏夹 - 音频</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 02:12:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:51:30 +0000</lastBuildDate>
     <itunes:image href="http://i2.hdslb.com/bfs/archive/db2563c7475f4ef8a94a489fb57bffe30ed182d5.jpg"/>
     <itunes:author>bilibili</itunes:author>
     <item>
@@ -1722,7 +1722,7 @@ SQL优化和读写分离
       <link>https://www.bilibili.com/video/BV16Q4y137p9</link>
       <guid isPermaLink="false">BV16Q4y137p9-audio</guid>
       <pubDate>Sun, 10 Dec 2023 07:35:20 +0000</pubDate>
-      <author>tojson</author>
+      <author>AI工程师Jason郭</author>
       <description>亿级数据导入如何优化？这个视频将会为你提供完整的解决方案、详细的优化点分析、完整配套的代码落地，纯纯的干货</description>
       <itunes:image href="http://i0.hdslb.com/bfs/archive/1cff8ffacdcc5039fdb1103efaec481454df6d53.jpg"/>
       <enclosure url="https://github.com/clickear/bili-fav-audio/releases/download/audio/BV16Q4y137p9.m4a" type="audio/mp4" length="20472073"/>

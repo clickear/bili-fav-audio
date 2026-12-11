@@ -5,7 +5,7 @@
     <link>https://space.bilibili.com/108635541/favlist?fid=55743041</link>
     <description>默认收藏夹 - 音频</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:51:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:18:10 +0000</lastBuildDate>
     <itunes:image href="http://i2.hdslb.com/bfs/archive/db2563c7475f4ef8a94a489fb57bffe30ed182d5.jpg"/>
     <itunes:author>bilibili</itunes:author>
     <item>
@@ -1935,8 +1935,7 @@ Java微服务技术栈全套：BV1LQ4y127n4
       <guid isPermaLink="false">BV1eg4y1V7AN-audio</guid>
       <pubDate>Wed, 17 May 2023 06:31:08 +0000</pubDate>
       <author>尚硅谷</author>
-      <description>【视频配套资料】关注公众号：尚硅谷教育，回复“视频资料”免费获取
-本套教程基于Flink新版1.17进行讲解，共分四大篇章：基础篇、核心篇、高阶篇、SQL篇。
+      <description>本套教程基于Flink新版1.17进行讲解，共分四大篇章：基础篇、核心篇、高阶篇、SQL篇。
 教程通过动画讲解、实战案例演示，带你掌握Flink构建可靠、高效的数据处理应用。</description>
       <itunes:image href="http://i1.hdslb.com/bfs/archive/97955761046755237db0eb2090dc7bb5d309b2ca.jpg"/>
       <enclosure url="https://github.com/clickear/bili-fav-audio/releases/download/audio/BV1eg4y1V7AN.m4a" type="audio/mp4" length="5098199"/>
@@ -2852,8 +2851,7 @@ simviso官方群-CS 3群 996160615</description>
       <guid isPermaLink="false">BV1PJ411n7xZ-audio</guid>
       <pubDate>Thu, 16 Jan 2020 02:13:56 +0000</pubDate>
       <author>尚硅谷</author>
-      <description>【配套资料】关注公众号：尚硅谷教育，回复“视频资料”免费获取
-【课程简介】全套课程分为《内存与垃圾回收篇》《字节码与类的加载篇》《性能监控与调优篇》三个篇章，由尚硅谷大咖亲自主刀，亲手绘制的图示，仅上篇就有50张之多...内容之强悍，可见一斑！</description>
+      <description>【课程简介】全套课程分为《内存与垃圾回收篇》《字节码与类的加载篇》《性能监控与调优篇》三个篇章，由尚硅谷大咖亲自主刀，亲手绘制的图示，仅上篇就有50张之多...内容之强悍，可见一斑！</description>
       <itunes:image href="http://i2.hdslb.com/bfs/archive/4884aab742ae594b4d02ec401aef4cd1bdc626e6.jpg"/>
       <enclosure url="https://github.com/clickear/bili-fav-audio/releases/download/audio/BV1PJ411n7xZ.m4a" type="audio/mp4" length="22885120"/>
     </item>

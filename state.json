@@ -5,7 +5,7 @@
     "mid": 108635541,
     "attr": 0,
     "title": "默认收藏夹",
-    "cover": "http://i2.hdslb.com/bfs/archive/db2563c7475f4ef8a94a489fb57bffe30ed182d5.jpg",
+    "cover": "http://i0.hdslb.com/bfs/archive/f994341ceaf3345747eb3782832918b9cd96b9c5.jpg",
     "upper": {
       "mid": 108635541,
       "name": "clickear",
@@ -28,7 +28,7 @@
     "state": 0,
     "fav_state": 0,
     "like_state": 0,
-    "media_count": 298,
+    "media_count": 299,
     "is_top": false,
     "is_kid_playlist": false,
     "kid_playlist_desc": ""
@@ -3232,6 +3232,18 @@
       "audio": {
         "size": 476042,
         "file": "BV1n71ezZEuR.m4a"
+      }
+    },
+    "BV1jnCJzkEvD": {
+      "bvid": "BV1jnCJzkEvD",
+      "title": "全网疯传！土豆姐的 7 条顶级 AI 提示词，就这？",
+      "intro": "手把手带你学习土豆姐的 AI 提示词和 Skills 设计，结合我的 AI 编程和带团队的真实经验，帮你玩转 AI 少走弯路，傻子可懂，对 AI 爱好者、AI 办公同学、程序员都有帮助。\n编程学习教程+实战项目+简历模板：codefather.cn\n免费 AI 编程教程：github.com/liyupi/ai-guide\n记得三连支持、关注鱼皮，让更多朋友学到知识哦~",
+      "cover": "http://i0.hdslb.com/bfs/archive/f994341ceaf3345747eb3782832918b9cd96b9c5.jpg",
+      "author": "程序员鱼皮",
+      "ctime": 1796905923,
+      "audio": {
+        "size": 7735431,
+        "file": "BV1jnCJzkEvD.m4a"
       }
     }
   }

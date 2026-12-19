@@ -5,8 +5,8 @@
     <link>https://space.bilibili.com/108635541/favlist?fid=55743041</link>
     <description>默认收藏夹 - 音频</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:23:34 +0000</lastBuildDate>
-    <itunes:image href="http://i0.hdslb.com/bfs/archive/f994341ceaf3345747eb3782832918b9cd96b9c5.jpg"/>
+    <lastBuildDate>Sat, 19 Dec 2026 16:26:34 +0000</lastBuildDate>
+    <itunes:image href="http://i1.hdslb.com/bfs/archive/b2b968af4d23b4c0cf6498aacb386bcfd05a5746.jpg"/>
     <itunes:author>bilibili</itunes:author>
     <item>
       <title>全网疯传！土豆姐的 7 条顶级 AI 提示词，就这？</title>
@@ -20,6 +20,21 @@
 记得三连支持、关注鱼皮，让更多朋友学到知识哦~</description>
       <itunes:image href="http://i0.hdslb.com/bfs/archive/f994341ceaf3345747eb3782832918b9cd96b9c5.jpg"/>
       <enclosure url="https://github.com/clickear/bili-fav-audio/releases/download/audio/BV1jnCJzkEvD.m4a" type="audio/mp4" length="7735431"/>
+    </item>
+    <item>
+      <title>为什么ai生成的ui页面一股塑料味?</title>
+      <link>https://www.bilibili.com/video/BV16SCbzCEts</link>
+      <guid isPermaLink="false">BV16SCbzCEts-audio</guid>
+      <pubDate>Tue, 08 Dec 2026 14:43:54 +0000</pubDate>
+      <author>吴哲轩chris</author>
+      <description>四步让ai生成的页面更精致。
+1.统一间距。我们用栅格来规范页面布局和间距；
+2.视觉降噪。减少页面中的颜色，去除多余的描边，用间距和卡片区分层级；
+3.优化图标和图表。去除页面中的emoji，换成极简的单色线性图标和图形，再细化图表的呈现方式；
+4.优化字体和文案。把页面中ai生成的废话文案换成真实的业务文案和数据对比，再指定用干净的无衬线英文和等宽数字字体。
+以上修改我也整理成了现成的“去ai味skill”，直接喂给ai就能告别粗糙页面。</description>
+      <itunes:image href="http://i1.hdslb.com/bfs/archive/b2b968af4d23b4c0cf6498aacb386bcfd05a5746.jpg"/>
+      <enclosure url="https://github.com/clickear/bili-fav-audio/releases/download/audio/BV16SCbzCEts.m4a" type="audio/mp4" length="782276"/>
     </item>
     <item>
       <title>当你把长期出差当成免费旅游</title>

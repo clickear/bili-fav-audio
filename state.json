@@ -5,7 +5,7 @@
     "mid": 108635541,
     "attr": 0,
     "title": "默认收藏夹",
-    "cover": "http://i0.hdslb.com/bfs/archive/f994341ceaf3345747eb3782832918b9cd96b9c5.jpg",
+    "cover": "http://i1.hdslb.com/bfs/archive/b2b968af4d23b4c0cf6498aacb386bcfd05a5746.jpg",
     "upper": {
       "mid": 108635541,
       "name": "clickear",
@@ -28,7 +28,7 @@
     "state": 0,
     "fav_state": 0,
     "like_state": 0,
-    "media_count": 299,
+    "media_count": 300,
     "is_top": false,
     "is_kid_playlist": false,
     "kid_playlist_desc": ""
@@ -3244,6 +3244,18 @@
       "audio": {
         "size": 7735431,
         "file": "BV1jnCJzkEvD.m4a"
+      }
+    },
+    "BV16SCbzCEts": {
+      "bvid": "BV16SCbzCEts",
+      "title": "为什么ai生成的ui页面一股塑料味?",
+      "intro": "四步让ai生成的页面更精致。\n1.统一间距。我们用栅格来规范页面布局和间距；\n2.视觉降噪。减少页面中的颜色，去除多余的描边，用间距和卡片区分层级；\n3.优化图标和图表。去除页面中的emoji，换成极简的单色线性图标和图形，再细化图表的呈现方式；\n4.优化字体和文案。把页面中ai生成的废话文案换成真实的业务文案和数据对比，再指定用干净的无衬线英文和等宽数字字体。\n以上修改我也整理成了现成的“去ai味skill”，直接喂给ai就能告别粗糙页面。",
+      "cover": "http://i1.hdslb.com/bfs/archive/b2b968af4d23b4c0cf6498aacb386bcfd05a5746.jpg",
+      "author": "吴哲轩chris",
+      "ctime": 1796741034,
+      "audio": {
+        "size": 782276,
+        "file": "BV16SCbzCEts.m4a"
       }
     }
   }
